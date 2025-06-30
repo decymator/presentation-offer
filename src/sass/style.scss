@@ -1,6 +1,17 @@
-@import "fonts";
+@import "variables";
 
 body {
-  background: green;
-  font-family: "Audiowide";
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  background-color: $background-color;
+  color: $text-color;
+  margin: 0;
+  padding: 0;
 }
+
+@import "hero";
+@import "offer";
+@import "about";
+@import "portfolio";
+@import "blog";
+@import "form";
