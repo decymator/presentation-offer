@@ -1,0 +1,209 @@
+.contact-form {
+  padding: 20px;
+  h2 {
+    text-align: center;
+  }
+  .dot-image {
+    width: 0.6em;
+    margin-bottom: -3px;
+    margin-left: 5px;
+  }
+  @media (min-width: 1200px) {
+    padding: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 1100px;
+    justify-content: space-between;
+    margin: auto;
+  }
+
+  .contact-description-container {
+    a {
+      text-decoration: none;
+      color: #fff;
+      cursor: pointer;
+    }
+    i {
+      color: $primary-color;
+    }
+    .logo {
+      width: 120px;
+      margin: 50px auto;
+      display: block;
+      @media (min-width: 768px) {
+        width: 200px;
+        margin: 150px auto;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      width: calc(40% - 30px);
+      margin-right: 60px;
+      margin-top: 100px;
+      .logo {
+        margin: 70px auto;
+      }
+    }
+    .description {
+      width: fit-content;
+      margin: 50px auto;
+      padding: 30px;
+      border-left: 2px solid $primary-color;
+      .description-item {
+        margin: auto;
+        margin-bottom: 15px;
+        display: flex;
+        flex-wrap: wrap;
+        i {
+          margin-right: 20px;
+        }
+        img {
+          width: 20px;
+        }
+      }
+    }
+    @media (min-width: 600px) {
+      h2 {
+        font-size: 2em;
+      }
+      .description {
+        font-size: 1em;
+        padding: 50px 70px;
+        margin-top: 70px;
+        .description-item {
+          margin-bottom: 35px;
+        }
+      }
+    }
+  }
+
+  .form-wrapper {
+    position: relative;
+    padding: 10px 30px 30px;
+    max-width: 400px;
+    margin: auto;
+    @media (min-width: 768px) {
+      width: 580px;
+      max-width: unset;
+    }
+    @media (min-width: 1200px) {
+      width: calc(50% - 30px);
+      max-width: 550px;
+      margin-right: 0px;
+      margin-left: 50px;
+      margin-top: 80px;
+    }
+    &:before {
+      position: absolute;
+      left: 0;
+      top: 0;
+      content: "";
+      border-left: 3px solid $primary-color;
+      border-top: 3px solid $primary-color;
+      width: 50px;
+      height: 75px;
+    }
+    &:after {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      content: "";
+      border-right: 3px solid $primary-color;
+      border-bottom: 3px solid $primary-color;
+      width: 50px;
+      height: 75px;
+    }
+
+    form {
+      background: #292929;
+      padding: 50px 20px 20px;
+      position: relative;
+      z-index: 2;
+      box-sizing: border-box;
+      label {
+        color: #929292;
+        font-weight: 700;
+        font-size: 0.8em;
+      }
+      h3 {
+        position: absolute;
+        top: -25px;
+        width: 100%;
+        text-align: center;
+        left: 0;
+      }
+      input,
+      textarea {
+        background: transparent;
+        border: 0;
+        border-bottom: 1px solid grey;
+        color: #fff;
+        padding: 5px 15px;
+        width: calc(100% - 30px);
+        margin-bottom: 20px;
+        margin-top: 8px;
+        &:focus {
+          outline: none;
+        }
+      }
+      button {
+        padding: 8px 30px;
+        background: #39ffbd;
+        margin-left: auto;
+        display: block;
+        border: 0;
+      }
+    }
+    @media (min-width: 600px) {
+      padding-top: 40px;
+      form {
+        padding: 90px 30px 30px;
+        width: 100%;
+
+        h3 {
+          font-size: 1.6em;
+          top: -1.6em;
+        }
+        input,
+        textarea {
+          margin-top: 20px;
+        }
+        button {
+          margin: 50px -20px 10px auto;
+          padding: 14px 50px;
+          font-weight: 800;
+        }
+      }
+      &:before {
+        width: 130px;
+        height: 130px;
+      }
+      &:after {
+        width: 130px;
+        height: 130px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      padding-top: 70px;
+      &:before {
+        width: 200px;
+        height: 200px;
+      }
+      &:after {
+        width: 200px;
+        height: 200px;
+      }
+      form {
+        width: 100%;
+        padding: 75px 40px 30px;
+        box-sizing: border-box;
+        input,
+        textarea {
+          width: 60%;
+          display: block;
+        }
+      }
+    }
+  }
+}
