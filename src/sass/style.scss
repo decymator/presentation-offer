@@ -1,4 +1,7 @@
+@import "normalize";
 @import "variables";
+@import "fonts";
+@import "../assets/css/general.scss";
 
 body {
   font-family: $font-family-base;
