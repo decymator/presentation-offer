@@ -1,8 +1,25 @@
 #offer {
-  padding: 20px;
+  padding: 70px 20px 20px;
   @media (min-width: 668px) {
-    padding: 20px 15vw;
+    padding-left: 15vw;
+    padding-right: 15vw;
   }
+  @media (min-width: 420px) {
+		padding-top: 95px;
+	}
+	@media (min-width: 576px) {
+		padding-top: 117px;
+	}
+	@media (min-width: 768px) {
+		padding-top: 145px;
+	}
+	@media (min-width: 992px) {
+		padding-top: 172px;
+	}	
+	@media (min-width: 1200px) {
+		padding-top: 179px;
+	}
+
   h2 {
     font-family: $font-family-base;
     font-size: 2em;
@@ -69,8 +86,6 @@
 
 @media (min-width: 1400px) {
   #offer {
-    padding: 50px;
-
     h2 {
       text-align: center;
       font-size: 2.2em;

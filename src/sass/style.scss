@@ -16,8 +16,14 @@ body {
   @media (min-width: 768px) {
     font-size: 18px;
   }
+  padding-bottom: 60px;
+  @media (min-width: 668px) {
+    padding-bottom: 0;
+  }
+  position: relative;
 }
 
+@import "header";
 @import "hero";
 @import "offer";
 @import "about";
