@@ -8,10 +8,10 @@
     <link href="/assets/css/solid.css" rel="stylesheet" />
     <link rel="stylesheet" href="/css/style.css" />
   </head>
-  <body>
+  <body class="{{ bodyClass }}">
     {% include "header.html" %} 
-    {% if page.url == '/portfolio/' %}
-      {% include "portfolio-page.html" %}
+    {% if bodyClass == 'portfolio-page' %}
+      {% include "portfolio-page-content.html" %}
     {% else %}
       {% include "hero.html" %} 
       {% include "offer.html" %} 
