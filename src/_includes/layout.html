@@ -3,15 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <title>{{ title }}</title>
-    <link href="assets/css/fontawesome.css" rel="stylesheet" />
-    <link href="assets/css/brands.css" rel="stylesheet" />
-    <link href="assets/css/solid.css" rel="stylesheet" />
-    <link rel="stylesheet" href="css/style.css" />
+    <link href="/assets/css/fontawesome.css" rel="stylesheet" />
+    <link href="/assets/css/brands.css" rel="stylesheet" />
+    <link href="/assets/css/solid.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/style.css" />
   </head>
   <body>
-    {% include "header.html" %} {% include "hero.html" %} {% include "offer.html" %} {% include "about.html"
-    %} {% include "portfolio.html" %} {% include "blog.html" %} {% include
-    "form.html" %}
+    {% include "header.html" %} 
+    {% if page.url == '/portfolio/' %}
+      {% include "portfolio-page.html" %}
+    {% else %}
+      {% include "hero.html" %} 
+      {% include "offer.html" %} 
+      {% include "about.html" %} 
+      {% include "portfolio.html" %} 
+      {% include "blog.html" %} 
+      {% include "form.html" %}
+    {% endif %}
     <footer>&copy; 2025 Moja Firma</footer>
   </body>
 </html>
