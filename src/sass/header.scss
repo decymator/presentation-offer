@@ -89,10 +89,11 @@
 }
 
 body.portfolio-page #header {
-  position: fixed;
-  bottom: 0;
-  right: 0;      
-  margin-bottom: 0;
-  width: 75vw;
-  
+  @media (min-width: 668px) {
+    position: fixed;
+    bottom: 0;
+    right: 0;      
+    margin-bottom: 0;
+    width: 75vw;
+  }
 }
