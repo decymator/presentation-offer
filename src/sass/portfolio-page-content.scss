@@ -2,8 +2,10 @@
 	position: relative;
 	
 	.clients-logos {
+		display: flex;
+		width: auto;
 		height: 100vh;
-		
+
 		.logo {
 			display: block;
 			width: 120px;
