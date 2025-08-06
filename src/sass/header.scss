@@ -91,9 +91,31 @@
 body.portfolio-page #header {
   @media (min-width: 668px) {
     position: fixed;
-    bottom: 0;
-    right: 0;      
+    padding: 15px 5vh;
+    bottom: 15px;
+    right: 0;
     margin-bottom: 0;
     width: 75vw;
+    border-top-left-radius: 100px;
+    border-bottom-left-radius: 100px;
+    border-bottom-right-radius: 0px;
+    background-color: #181818;
   }
+}
+body.portfolio-page #header .logo {
+  @media (min-width: 668px) {
+    width: 80px;
+  }
+  @media (min-width: 768px) {
+    width: 120px;
+    margin-left: 20px;
+  }
+}
+body.portfolio-page #header .nav {
+  @media (min-width: 1200px) {
+    margin-right: 80px;
+  }
+}
+body.portfolio-page #header .nav li a[href='#portfolio'] {
+  font-weight: $font-weight-bold;
 }
