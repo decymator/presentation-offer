@@ -3,15 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <title>{{ title }}</title>
-    <link href="assets/css/fontawesome.css" rel="stylesheet" />
-    <link href="assets/css/brands.css" rel="stylesheet" />
-    <link href="assets/css/solid.css" rel="stylesheet" />
-    <link rel="stylesheet" href="css/style.css" />
+    <link href="/assets/css/fontawesome.css" rel="stylesheet" />
+    <link href="/assets/css/brands.css" rel="stylesheet" />
+    <link href="/assets/css/solid.css" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/style.css" />
   </head>
-  <body>
-    {% include "header.html" %} {% include "hero.html" %} {% include "offer.html" %} {% include "about.html"
-    %} {% include "portfolio.html" %} {% include "blog.html" %} {% include
-    "form.html" %}
-    <footer>&copy; 2025 Moja Firma</footer>
+  <body class="{{ bodyClass }}">
+    {% if bodyClass == 'portfolio-page' %}
+      {# Ustalenia z końca lipca dla header na stronie portfolio -> header ma zostać wstawiony do kodu portfolio-page ze względu na konieczność dostosowania linków w menu: dla portfolio-page muszą mieć prefiks strony głównej, dla strony głównej jedynie prefiks id (#), żeby nie odświeżać całej strony; na razie pozostawiam {% include "header.html" %} w obrębie {% if bodyClass == 'portfolio-page' %}, żeby można zobaczyć aktualne zachowanie headera w zależności od wersji mobile - desktop; style wymagają dopracowania #}
+      {% include "header.html" %} 
+      {% include "pages/portfolio/portfolio.html" %}
+    {% else %}
+      {% include "header.html" %}
+      {% include "hero.html" %} 
+      {% include "offer.html" %} 
+      {% include "about.html" %} 
+      {% include "portfolio.html" %} 
+      {% include "blog.html" %} 
+      {% include "form.html" %}
+      <footer>&copy; 2025 Moja Firma</footer>
+    {% endif %}
   </body>
 </html>
