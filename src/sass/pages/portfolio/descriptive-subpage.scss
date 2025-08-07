@@ -1,0 +1,138 @@
+#descriptive-section {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  margin: 30px auto;
+  max-width: 1763px;
+  padding: 0 40px;
+  width: 100%;
+  height: 880px;
+  @media (min-width: 992px) {
+    width: 40%;
+  }
+  .sidebar {
+    width: 100%;
+    @media (min-width: 992px) {
+      width: 10%;
+    }
+  }
+  .header {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 60px 0;
+    gap: 30px;
+    @media (min-width: 1200px) {
+      flex-direction: row;
+      justify-content: space-between;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 0;
+      font-family: $font-family-heading;
+      letter-spacing: 0.4px;
+      font-weight: $font-weight-medium;
+      @media (min-width: 1200px) {
+        font-size: 16px;
+      }
+    }
+    button {
+      padding: 12px 18px;
+      font-size: 16px;
+      background-color: transparent;
+      color: white;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: color 0.5s;
+      &:hover {
+        color: $primary-color;
+      }
+      &:hover .img {
+        color: $primary-color;
+        animation: wiggle 0.4s ease-in-out;
+      }
+      span {
+        font-weight: bold;
+      }
+    }
+    .img {
+      padding-left: 7px;
+      font-size: 16px;
+      color: white;
+      transition: color 0.5s;
+    }
+  }
+  .description {
+    margin-top: 40px;
+    h2 {
+      font-size: 45px;
+      padding: 10px 0;
+    }
+    p {
+      padding-right: 30px;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+  }
+  .link {
+    position: relative;
+    display: block;
+    margin-top: 150px;
+    margin-left: auto;
+    margin-right: 20px;
+    @media (min-width: 1400px) {
+      margin-top: 300px;
+    }
+  }
+
+  .button {
+    position: relative;
+    display: inline-block;
+    width: 150px;
+    height: 50px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .arrow-icon {
+    width: 80%;
+    height: auto;
+    display: block;
+  }
+
+  .button span {
+    width: 160px;
+    position: absolute;
+    top: 50%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    font-size: 14px;
+    transition: color 0.5s;
+    &:hover {
+      color: $primary-color;
+    }
+    @media (min-width: 992px) {
+      font-size: 16px;
+    }
+  }
+  @keyframes wiggle {
+    0% {
+      transform: rotate(0deg);
+    }
+    25% {
+      transform: rotate(10deg);
+    }
+    50% {
+      transform: rotate(-10deg);
+    }
+    75% {
+      transform: rotate(5deg);
+    }
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+}
