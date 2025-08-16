@@ -12,7 +12,7 @@
     {% if bodyClass == 'portfolio-page' %}
       {# Ustalenia z końca lipca dla header na stronie portfolio -> header ma zostać wstawiony do kodu portfolio-page ze względu na konieczność dostosowania linków w menu: dla portfolio-page muszą mieć prefiks strony głównej, dla strony głównej jedynie prefiks id (#), żeby nie odświeżać całej strony; na razie pozostawiam {% include "header.html" %} w obrębie {% if bodyClass == 'portfolio-page' %}, żeby można zobaczyć aktualne zachowanie headera w zależności od wersji mobile - desktop; style wymagają dopracowania #}
       {% include "header.html" %} 
-      {% include "pages/portfolio/portfolio.html" %}
+      {% include "pages/portfolio/logo-menu.html" %}
     {% else %}
       {% include "header.html" %}
       {% include "hero.html" %} 
