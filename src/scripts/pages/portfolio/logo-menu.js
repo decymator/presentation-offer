@@ -3,7 +3,7 @@ class LogoMenu {
 	#logos = [];
 	#arrowDown = null;
 	#arrowRight = null;
-	#step = 100;
+	#step = 130;
 
 	init() {
 		this.#cacheDOMElements();
