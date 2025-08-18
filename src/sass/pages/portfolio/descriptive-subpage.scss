@@ -6,15 +6,10 @@
   max-width: 1763px;
   padding: 0 40px;
   width: 100%;
-  height: 880px;
+  height: auto;
   @media (min-width: 992px) {
-    width: 40%;
-  }
-  .sidebar {
-    width: 100%;
-    @media (min-width: 992px) {
-      width: 10%;
-    }
+    width: calc(50% - (#{$sidebar-logos-desktop-width} / 2));
+    float: left;
   }
   .header {
     display: flex;
@@ -81,7 +76,7 @@
     margin-left: auto;
     margin-right: 20px;
     @media (min-width: 1400px) {
-      margin-top: 300px;
+      margin-top: 200px;
     }
   }
 
