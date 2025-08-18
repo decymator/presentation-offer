@@ -5,7 +5,7 @@
   position: relative;
   z-index: 9999;
 
-  @media (min-width: 668px) {
+  @media (min-width: 992px) {
     padding: 20px 10vw;
     display: flex;
     justify-content: space-between;
@@ -19,7 +19,7 @@
     width: 120px;
     display: inline-block;
 
-    @media (min-width: 668px) {
+    @media (min-width: 992px) {
       display: block;
       margin: 0;
     }
@@ -39,7 +39,7 @@
     box-shadow: 0 -8px 8px 0 rgba(0, 0, 0, 0.27);
     padding: $spacing-sm 0;
 
-    @media (min-width: 668px) {
+    @media (min-width: 992px) {
       position: static;
       width: auto;
       background: none;
@@ -54,12 +54,17 @@
       justify-content: space-between;
       padding: 0 20px;
 
-      @media (min-width: 450px) {
-        gap: 3rem;
+      @media (min-width: 200px) {
+        gap: 1rem;
         padding: 0 10vw;
       }
 
-      @media (min-width: 668px) {
+      @media (min-width: 450px) {
+        gap: 2rem;
+        padding: 0 10vw;
+      }
+
+      @media (min-width: 992px) {
         justify-content: flex-start;
         padding: 0;
       }
@@ -79,6 +84,14 @@
             color: $primary-color;
           }
 
+          @media (min-width: 200px){
+            font-size: 10px;
+          }
+
+          @media (min-width: 300px){
+            font-size: 12px;
+          }
+          
           @media (min-width: 420px) {
             font-size: $font-size-base;
           }
@@ -86,36 +99,4 @@
       }
     }
   }
-}
-
-body.portfolio-page #header {
-  @media (min-width: 668px) {
-    position: fixed;
-    padding: 15px 5vh;
-    bottom: 15px;
-    right: 0;
-    margin-bottom: 0;
-    width: 75vw;
-    border-top-left-radius: 100px;
-    border-bottom-left-radius: 100px;
-    border-bottom-right-radius: 0px;
-    background-color: #181818;
-  }
-}
-body.portfolio-page #header .logo {
-  @media (min-width: 668px) {
-    width: 80px;
-  }
-  @media (min-width: 768px) {
-    width: 120px;
-    margin-left: 20px;
-  }
-}
-body.portfolio-page #header .nav {
-  @media (min-width: 1200px) {
-    margin-right: 80px;
-  }
-}
-body.portfolio-page #header .nav li a[href='#portfolio'] {
-  font-weight: $font-weight-bold;
 }
