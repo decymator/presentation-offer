@@ -2,27 +2,16 @@
 <html lang="pl">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.png" />
     <title>{{ title }}</title>
-    <link href="/assets/css/fontawesome.css" rel="stylesheet" />
-    <link href="/assets/css/brands.css" rel="stylesheet" />
-    <link href="/assets/css/solid.css" rel="stylesheet" />
     <link rel="stylesheet" href="/css/style.css" />
   </head>
   <body class="{{ bodyClass }}">
-    {% if bodyClass == 'portfolio-page' %}
-      {% include "pages/portfolio/header-portfolio.html" %} 
-      {% include "pages/portfolio/logo-menu.html" %}
-      {% include "pages/portfolio/descriptive-section.html" %}
-      {% include "pages/portfolio/graphic-section.html" %}
-    {% else %}
-      {% include "header.html" %}
-      {% include "hero.html" %} 
-      {% include "offer.html" %} 
-      {% include "about.html" %} 
-      {% include "portfolio.html" %} 
-      {% include "blog.html" %} 
-      {% include "form.html" %}
-      <footer>&copy; 2025 Moja Firma</footer>
+    {% if bodyClass == 'portfolio' %} {% include "wrapper.html" %} {% else %} {%
+    include "header.html" %} {% include "hero.html" %} {% include "offer.html"
+    %} {% include "about.html" %} {% include "portfolio.html" %} {% include
+    "blog.html" %} {% include "form.html" %}
+    <footer>&copy; 2025 Odev.pl</footer>
     {% endif %}
   </body>
 </html>

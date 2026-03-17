@@ -1,0 +1,64 @@
+#logo-menu {
+  /* dla Chrome, Edge, Safari */
+
+  /* dla Firefoxa */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #444 #1e1e1e;
+  }
+  height: 130px;
+  width: 100%;
+  overflow: hidden;
+  overflow-x: auto;
+  .logo-wrapper {
+    display: flex;
+    padding-bottom: 40px;
+    .item {
+      padding: 30px;
+      text-align: center;
+      opacity: 0.3;
+      cursor: pointer;
+      &.active {
+        opacity: 1;
+        zoom: 1.1;
+      }
+      &:hover {
+        zoom: 1.1;
+      }
+    }
+  }
+
+  @media (min-width: 992px) {
+    width: 160px;
+    float: left;
+    height: 100vh;
+    overflow: hidden;
+    overflow-y: auto;
+
+    .logo-wrapper {
+      width: 160px;
+      flex-direction: column;
+      .item {
+        padding: 20px;
+      }
+    }
+  }
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1); /* ciemno-szare tło */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444; /* kolor suwaka */
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}

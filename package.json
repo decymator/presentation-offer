@@ -21,7 +21,7 @@
     "copy:assets": "cpx \"src/assets/**/*\" dist/assets",
     "copy:html": "cpx \"src/**/*.html\" dist/",
     "copy": "npm-run-all copy:*",
-    "build": "npm-run-all build-dev build:eleventy copy",
+    "build": "npm-run-all build-dev build:eleventy",
     "watch:sass": "onchange \"src/sass/**/*.scss\" -- npm-run-all build-dev copy:css",
     "watch:eleventy": "eleventy --serve --watch",
     "watch:browsersync": "browser-sync start --server dist --files \"dist/**/*\"",

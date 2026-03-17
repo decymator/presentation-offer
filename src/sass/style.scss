@@ -1,7 +1,6 @@
 @import "normalize";
 @import "variables";
 @import "fonts";
-@import "../assets/css/general.scss";
 
 body {
   font-family: $font-family-base;
@@ -30,7 +29,6 @@ body {
 @import "portfolio";
 @import "blog";
 @import "form";
-@import "pages/portfolio/graphic-section";
-@import "pages/portfolio/descriptive-section";
-@import "pages/portfolio/logo-menu";
-@import "pages/portfolio/header-portfolio.scss";
+@import "portfolio/logo-menu";
+@import "portfolio/header-portfolio.scss";
+@import "portfolio/wrapper.scss";
