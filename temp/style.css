@@ -1,0 +1,158 @@
+body {
+    font-family: "Lato", sans-serif;
+    font-size: 13px;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(75deg, #0b0c0c, #2a2a2a);
+    min-height: 100vh;
+    padding-bottom: 60px;
+    position: relative;
+}
+
+section {
+    display: block;
+}
+
+/* ==== CLASSES ==== */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 40px;
+    position: relative;
+}
+
+
+
+.image-wrapper {
+    position: relative;
+    width: 55%;
+    aspect-ratio: 16 / 9;
+}
+
+.image-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+.drone {
+    position: absolute;
+    bottom: -50px;
+    right: -160px;
+    width: 320px;
+    pointer-events: none;
+}
+
+
+
+.description-wrapper {
+    width: 40%;
+    padding-left: 170px;
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    filter: drop-shadow(1px 2px 3.3px rgba(0,0,0, 0.78));
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cfcfcf;
+    margin-bottom: 30px;
+    max-width: 420px;
+}
+
+
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 24px;
+    background-color: #2b2e2f;
+    border: 1px solid #4ceaae;
+    color: #39ffbd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.arrow {
+    position: relative;
+    margin-left: 10px;
+    top: 0.5px;
+    width: 10px;
+    transition: transform 0.2s ease;
+}
+
+
+
+
+.button:hover .arrow {
+    transform: translateX(5px);
+}
+
+/* ====== MOBILE ====== */
+
+@media (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+
+    .image-wrapper {
+        width: 100%;
+        order: 1;
+    }
+
+    .description-wrapper {
+        width: 100%;
+        padding-left: 0;
+        margin-top: 30px;
+        order: 2;
+    }
+
+
+    .drone {
+        display: none;
+    }
+
+    .title {
+        font-size: 24px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+}
+
+/* ====== TABLET/DESKTOP ====== */
+
+@media (min-width: 769px) {
+
+    .container {
+        flex-direction: row;
+    }
+
+    .image-wrapper {
+        width: 55%;
+    }
+
+    .description-wrapper {
+        width: 40%;
+        padding-left: 170px;
+    }
+
+    .drone {
+        display: block;
+    }
+}
